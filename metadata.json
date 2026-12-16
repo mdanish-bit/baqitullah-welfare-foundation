@@ -1,0 +1,6 @@
+{
+  "name": "Baqitullah Welfare Foundation",
+  "description": "Official welfare, education, orphan sponsorship, and institutional transparency portal for Baqitullah Welfare Foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
